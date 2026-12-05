@@ -34,7 +34,7 @@ Dashboard hỗ trợ theo dõi tình hình triển khai dữ liệu khách hàng
 ![CDP Details](images/cdp/chi%20ti%E1%BA%BFt.jpg)
 
 ### Campaign Uplift Analysis
-![CDP Uplift](images/cdp/campaign-uplift.jpg)
+![CDP Uplift](https://raw.githubusercontent.com/backbluelong/Retail-Analytics-Portfolio/main/images/cdp/k%E1%BA%BFt%20qu%E1%BA%A3%20uplift.jpg)
 
 ### Campaign Performance – NPI
 ![CDP NPI](images/cdp/campaign%20NPI.jpg)
