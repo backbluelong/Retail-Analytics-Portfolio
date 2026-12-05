@@ -23,19 +23,19 @@ Dashboard hỗ trợ theo dõi tình hình triển khai dữ liệu khách hàng
 
 ### 3.1. Overview Dashboard
 
-![Overview Dashboard](images/tổng%20quan.jpg)
+![Overview Dashboard](images/cdp/t%E1%BB%95ng%20quan.jpg)
 
 ### 3.2. Detailed Performance Report
 
-![Detailed Performance Report](images/chi%20tiết.jpg)
+![Detailed Performance Report](images/cdp/chi%20ti%E1%BA%BFt.jpg)
 
 ### 3.3. Campaign Uplift Analysis
 
-![Campaign Uplift Analysis](images/kết%20quả%20uplift.jpg)
+![Campaign Uplift Analysis](images/cdp/k%E1%BA%BFt%20qu%E1%BA%A3%20uplift.jpg)
 
 ### 3.4. Campaign Performance – NPI
 
-![Campaign Performance](images/campaign%20NPI.jpg)
+![Campaign Performance](images/cdp/campaign%20NPI.jpg)
 
 ## 4. Công nghệ sử dụng (Technical Skills)
 
